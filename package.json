@@ -2,7 +2,7 @@
   "name": "markdown-wiremark",
   "displayName": "Wiremark Markdown Preview (Unofficial)",
   "description": "Render ```wireframe and ```wiremark blocks (wiremark) in VS Code's built-in Markdown preview",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "publisher": "sealcorp",
   "license": "MIT",
   "repository": {
