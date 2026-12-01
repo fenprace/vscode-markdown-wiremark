@@ -2,15 +2,31 @@
   "name": "markdown-wiremark",
   "displayName": "Markdown Preview Wiremark Support",
   "description": "Render ```wireframe and ```wiremark blocks (wiremark) in VS Code's built-in Markdown preview",
-  "version": "0.0.1",
-  "publisher": "local",
+  "version": "0.1.0",
+  "publisher": "sealcorp",
   "license": "MIT",
-  "private": true,
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/fenprace/vscode-markdown-wiremark.git"
+  },
+  "bugs": {
+    "url": "https://github.com/fenprace/vscode-markdown-wiremark/issues"
+  },
+  "homepage": "https://github.com/fenprace/vscode-markdown-wiremark#readme",
   "engines": {
     "vscode": "^1.80.0"
   },
   "categories": [
+    "Visualization",
     "Other"
+  ],
+  "keywords": [
+    "wiremark",
+    "wireframe",
+    "markdown",
+    "preview",
+    "mockup",
+    "markdown-it"
   ],
   "main": "./dist/vscodeExtension.js",
   "activationEvents": [],

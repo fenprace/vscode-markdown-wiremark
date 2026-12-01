@@ -4,3 +4,5 @@ examples/
 node_modules/
 tsconfig.json
 .gitignore
+.github/
+docs/
