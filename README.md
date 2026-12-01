@@ -1,4 +1,4 @@
-# Markdown Preview Wiremark Support
+# Wiremark Markdown Preview (Unofficial)
 
 Renders ` ```wireframe ` and ` ```wiremark ` blocks ([wiremark](https://docs.wiremark.dev/)) in VS Code's built-in Markdown preview, the way Mermaid extensions do.
 
